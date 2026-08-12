@@ -25,9 +25,9 @@ def main():
 
             # Mengecek tebakan
             if tebakan < angka_rahasia:
-                print("❌ Terlalu rendah! Coba lagi.\n")
+                print("❌ Terlalu rendah! Coba lagi  ya!!.\n")
             elif tebakan > angka_rahasia:
-                print("❌ Terlalu tinggi! Coba lagi.\n")
+                print("❌ Terlalu tinggi! Coba lagi ya!!.\n")
             else:
                 print(
                     f"\n🎉 Selamat! Tebakanmu benar: {angka_rahasia}"
